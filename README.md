@@ -49,3 +49,21 @@ A Streamlit app for estimating used car sell prices from your dataset. The app u
 - The `models/` folder is excluded from Git and generated locally.
 - If you change the CSV dataset, rerun `train_model.py` before using the app.
 - Use the GitHub repo link above to view code, share the project, or add collaborators.
+
+## Deploy to Streamlit Community Cloud
+
+1. Push the repo to GitHub (already done):
+
+```powershell
+git push origin main
+```
+
+2. Go to https://share.streamlit.io and log in with GitHub.
+3. Click **New app** and select:
+   - Owner: `emmagbest`
+   - Repository: `car-price-predictor`
+   - Branch: `main`
+   - File path: `app.py`
+4. Click **Deploy**.
+
+Streamlit Cloud will install dependencies from `requirements.txt`, use `.streamlit/config.toml`, and launch your app automatically.
