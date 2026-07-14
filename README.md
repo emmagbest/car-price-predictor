@@ -1,10 +1,22 @@
 # Car Price Predictor
 
-This workspace contains a simple ML pipeline and a Streamlit app to predict car sell prices from `carprices.csv`.
+A Streamlit app for estimating used car sell prices from your dataset. The app uses preprocessing, categorical encoding, and a trained `RandomForestRegressor` pipeline.
 
-Quick steps:
+## Repository
 
-1. Create and activate the venv (already done previously):
+- GitHub: https://github.com/emmagbest/car-price-predictor
+
+## Features
+
+- Clean, colorful Streamlit UI
+- Table-style input layout
+- Categorical and numeric feature preprocessing
+- Real-time price prediction
+- Local model training via `train_model.py`
+
+## Setup
+
+1. Activate the virtual environment:
 
 ```powershell
 . .\.venv\Scripts\Activate.ps1
@@ -22,8 +34,18 @@ Quick steps:
 .venv\Scripts\python train_model.py
 ```
 
-4. Run the Streamlit app and open the link shown (usually `http://localhost:8501`):
+4. Run the app:
 
 ```powershell
 .venv\Scripts\streamlit run app.py --server.port 8501
 ```
+
+5. Open the app in your browser:
+
+- `http://localhost:8501`
+
+## Notes
+
+- The `models/` folder is excluded from Git and generated locally.
+- If you change the CSV dataset, rerun `train_model.py` before using the app.
+- Use the GitHub repo link above to view code, share the project, or add collaborators.
